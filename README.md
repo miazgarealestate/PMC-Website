@@ -27,7 +27,7 @@ robots.txt / sitemap.xml   SEO
 2. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git.
 3. Select this repo. Build command: none. Output directory: `/`.
 4. Attach `pmcbuild.ca` and `www.pmcbuild.ca` under Custom Domains.
-5. On the `pmcbuild.com` zone: add proxied A records for `@` and `www` pointing to `192.0.2.1`, then create a Redirect Rule forwarding all traffic to `https://www.pmcbuild.ca`.
+5. On the `pmcbuild.com` zone: add proxied A records for `@` and `www` pointing to `192.0.2.1`, then create a Redirect Rule forwarding all traffic to `https://pmcbuild.ca`.
 
 ## Contact form
 

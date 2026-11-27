@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.pmcbuild.ca/sitemap.xml
+Sitemap: https://pmcbuild.ca/sitemap.xml
