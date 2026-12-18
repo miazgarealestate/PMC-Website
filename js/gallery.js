@@ -1,4 +1,4 @@
-// PMC Build — project photo gallery lightbox
+// PM Contracting — project photo gallery lightbox
 document.addEventListener('DOMContentLoaded', () => {
   const items = Array.from(document.querySelectorAll('.gallery-item'));
   if (!items.length) return;

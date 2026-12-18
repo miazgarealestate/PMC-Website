@@ -3,9 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projects &amp; Case Studies | PMC Build — South Okanagan Construction Consulting</title>
-<meta name="description" content="Case studies of projects Pat Miazga has managed: civil works, building envelope, masonry, concrete, landscaping and emergency response across BC, AB, SK and MB — with full photo galleries and the goal, challenge, approach and outcome for each.">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<title>Projects &amp; Case Studies | PM Contracting</title>
+<meta name="description" content="Case studies of civil works, building envelope, masonry, concrete and landscaping projects across BC, AB, SK and MB, with photo galleries.">
 <link rel="canonical" href="https://pmcbuild.ca/projects.html">
+<meta property="og:site_name" content="PM Contracting">
+<meta property="og:title" content="Projects &amp; Case Studies | PM Contracting">
+<meta property="og:description" content="Case studies of civil works, building envelope, masonry, concrete and landscaping projects across BC, AB, SK and MB, with photo galleries.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pmcbuild.ca/projects.html">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,16 +26,24 @@
   .ref-table td{padding:18px 16px; border-bottom:1px solid var(--line); vertical-align:top; font-size:0.9rem;}
   .ref-table .loc{font-family:var(--serif); font-size:1.05rem; white-space:nowrap; color:var(--stone);}
   .ref-table .scope{color:var(--stone-dim);}
+  @media (max-width:640px){
+    .ref-table{table-layout:fixed;}
+    .ref-table th,.ref-table td{padding:10px 8px; overflow-wrap:anywhere;}
+    .ref-table th:first-child{width:35%;}
+    .ref-table .loc{white-space:normal; font-size:.95rem;}
+  }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header>
   <div class="nav">
-    <a href="index.html" class="brandmark">PMC <span>BUILD</span></a>
+    <a href="index.html" class="brandmark" aria-label="PM Contracting, home">PM <span>CONTRACTING</span></a>
     <nav class="links">
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
+      <a href="procurement.html">Procurement</a>
       <a href="projects.html" class="active">Projects</a>
       <a href="process.html">Process</a>
       <a href="service-area.html">Service Area</a>
@@ -39,6 +53,7 @@
     <a href="contact.html" class="nav-cta">Book a Consultation</a>
   </div>
 </header>
+<main id="main">
 
 <section class="page-hero">
   <div class="wrap">
@@ -55,7 +70,7 @@
     <div class="section-head">
       <span class="eyebrow">Completed &amp; Active Work</span>
       <h2>A Sample of Recent Projects.</h2>
-      <p>A small cross-section of the work PMC Build has managed. Click into any project for the full story — goal, challenge, approach, outcome — and the complete photo set.</p>
+      <p>A small cross-section of the work Pat Miazga has managed. Click into any project for the full story — goal, challenge, approach, outcome — and the complete photo set.</p>
     </div>
   </div>
   <div class="wrap">
@@ -199,7 +214,7 @@
     <div class="section-head">
       <span class="eyebrow">More Completed Work</span>
       <h2>Additional Projects</h2>
-      <p>A broader look at project scopes PMC Build has managed. Full case studies for these are being added on an ongoing basis.</p>
+      <p>A broader look at project scopes Pat Miazga has managed. Full case studies for these are being added on an ongoing basis.</p>
     </div>
     <table class="ref-table">
       <thead><tr><th>Location</th><th>Scope</th></tr></thead>
@@ -229,35 +244,38 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="index.html" class="brandmark">PMC <span>BUILD</span></a>
-        <p>Construction consulting, project management, and owner representation for the South Okanagan.</p>
+        <a href="index.html" class="brandmark" aria-label="PM Contracting, home">PM <span>CONTRACTING</span></a>
+        <span class="brand-descriptor">Construction &middot; Project Management &middot; Procurement</span>
+        <p>Based in the South Okanagan, British Columbia.</p>
       </div>
       <div class="footer-col">
-        <h4>Company</h4>
+        <p class="footer-heading">Company</p>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
+        <a href="procurement.html">Procurement</a>
         <a href="process.html">Process</a>
+        <a href="privacy.html">Privacy Policy</a>
       </div>
       <div class="footer-col">
-        <h4>Explore</h4>
+        <p class="footer-heading">Explore</p>
         <a href="projects.html">Projects</a>
         <a href="service-area.html">Service Area</a>
         <a href="resources.html">Resources</a>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
+        <p class="footer-heading">Contact</p>
         <a href="mailto:pmcontracting2020@gmail.com">pmcontracting2020@gmail.com</a>
         <p>South Okanagan, BC</p>
         <a href="contact.html">Book a Consultation</a>
       </div>
     </div>
     <div class="footer-row">
-      <span>&copy; 2026 PMC Build — a division of Pat Miazga Contracting Ltd. (BC1528503)</span>
-      <span>Licensed &amp; Insured, British Columbia</span>
+      <span>&copy; 2026 PM Contracting. All rights reserved.</span>
     </div>
   </div>
 </footer>

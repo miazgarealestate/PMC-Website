@@ -1,5 +1,5 @@
 /* ============================================================
-   PMC BUILD — Design System
+   PM CONTRACTING — Design System
    Construction Consulting · Project Management · South Okanagan
    ============================================================ */
 
@@ -71,13 +71,33 @@ header{
   max-width:1180px; margin:0 auto;
 }
 .brandmark{
+  display:inline-flex;
+  align-items:center;
+  gap:11px;
   font-family:var(--serif);
-  font-size:1.15rem;
-  letter-spacing:0.02em;
+  font-size:1.1rem;
+  font-weight:500;
+  letter-spacing:0.06em;
   color:var(--stone);
+  white-space:nowrap;
 }
-.brandmark span{color:var(--bronze-bright);}
-nav.links{display:flex; gap:34px;}
+.brandmark::before{
+  content:"";
+  flex:none;
+  width:30px; height:30px;
+  background:url("../images/pm-mark.svg") center/contain no-repeat;
+}
+.brandmark span{color:var(--bronze-bright); letter-spacing:0.14em; font-size:0.86em;}
+.brand-descriptor{
+  display:block;
+  margin-bottom:12px;
+  font-family:var(--mono);
+  font-size:0.66rem;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--bronze-bright);
+}
+nav.links{display:flex; gap:18px;}
 nav.links a{
   font-family:var(--mono);
   font-size:0.74rem;
@@ -412,9 +432,10 @@ footer{
   padding-bottom:44px;
   border-bottom:1px solid var(--line);
 }
-.footer-brand .brandmark{display:block; margin-bottom:14px;}
+.footer-brand .brandmark{display:inline-flex; margin-bottom:14px;}
 .footer-brand p{font-size:0.9rem; max-width:32ch;}
-.footer-col h4{
+.footer-col h4,
+.footer-col .footer-heading{
   font-family:var(--mono);
   font-size:0.7rem;
   letter-spacing:0.1em;
@@ -457,8 +478,6 @@ footer{
 
 /* ===== RESPONSIVE ===== */
 @media (max-width:900px){
-  nav.links{display:none;}
-  .menu-toggle{display:block;}
   .about-grid{grid-template-columns:1fr; gap:40px;}
   .service-grid{grid-template-columns:1fr;}
   .process-rail{grid-template-columns:1fr; }
@@ -467,6 +486,14 @@ footer{
   .process-step::before{display:none;}
   .case-grid{grid-template-columns:1fr;}
   .footer-grid{grid-template-columns:1fr 1fr; gap:32px;}
+}
+@media (max-width:1100px){
+  nav.links{display:none;}
+  .menu-toggle{display:block;}
+  .nav-cta{display:none;}
+}
+@media (max-width:640px){
+  .nav{padding:16px 20px;}
 }
 @media (max-width:560px){
   .footer-grid{grid-template-columns:1fr;}
@@ -627,4 +654,70 @@ footer{
 }
 @media (max-width:560px){
   .project-grid{grid-template-columns:1fr;}
+}
+
+/* ===== LEGAL / PRIVACY PAGE ===== */
+.legal{max-width:760px;}
+.legal h3, .legal h2{font-size:1.25rem; margin-top:34px;}
+.legal h3:first-child, .legal h2:first-child{margin-top:0;}
+.legal p{margin-top:10px; max-width:68ch;}
+
+
+/* Business divisions and responsive layout safeguards. */
+.division-grid,.supply-steps{
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:1px; background:var(--line); border:1px solid var(--line);
+}
+.supply-steps{grid-template-columns:repeat(2,minmax(0,1fr));}
+.division-grid a:focus-visible{outline:2px solid var(--bronze-bright); outline-offset:-3px;}
+.about-grid > *, .footer-grid > *, .case-grid > *, .project-grid > *, .service-grid > *{min-width:0;}
+.footer-col a,.footer-col p,.legal a{overflow-wrap:anywhere;}
+.stat-row{flex-wrap:wrap; gap:24px 44px;}
+.trust-item{white-space:normal;}
+.hero-actions > a{max-width:100%; text-align:center; overflow-wrap:anywhere;}
+@media (max-width:900px){
+  .division-grid{grid-template-columns:minmax(0,1fr);}
+}
+@media (max-width:560px){
+  .wrap{padding-left:20px; padding-right:20px;}
+  .hero{padding-top:112px;}
+  .hero-content{padding:0 20px 32px;}
+  .hero-sub{font-size:1rem;}
+  .page-hero{padding-top:116px;}
+  .stat-row{gap:18px 24px;}
+  .service-card{padding:24px;}
+  .supply-steps{grid-template-columns:minmax(0,1fr);}
+  .footer-brand .brandmark{gap:8px;}
+}
+
+
+/* ===== DIVISIONS, FOOTER LEGAL LINE ===== */
+.division-list{list-style:none; margin:18px 0 0; padding:0;}
+.division-list li{position:relative; padding:6px 0 6px 18px; font-size:0.93rem; color:var(--stone);}
+.division-list li::before{content:""; position:absolute; left:0; top:15px; width:8px; height:1px; background:var(--bronze-bright);}
+.division-note{margin-top:16px; font-family:var(--mono); font-size:0.68rem; letter-spacing:0.04em; line-height:1.6; text-transform:uppercase; color:var(--stone-dim);}
+.service-card .service-tag{display:block; margin-top:20px;}
+.footer-legal{margin-top:12px; font-family:var(--mono); font-size:0.66rem; letter-spacing:0.03em; color:var(--stone-dim); opacity:0.85;}
+.audience-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line);}
+@media (max-width:900px){.audience-grid{grid-template-columns:minmax(0,1fr);}}
+
+/* Study-field headings: h2 in markup for a valid outline, styled as small bold labels */
+.study-field h2{font-family:var(--sans,'Inter',sans-serif);font-size:1rem;font-weight:700;line-height:1.6;letter-spacing:0;margin:0;color:var(--stone);}
+
+/* Accessibility: skip link, text-link affordance in legal copy, main landmark focus */
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:1000;background:var(--bronze-bright);color:var(--ink);padding:10px 16px;font-family:var(--mono);font-size:0.8rem;}
+.skip-link:focus{left:8px;}
+.legal a{text-decoration:underline;text-underline-offset:3px;}
+main:focus{outline:none;}
+
+/* Final polish: hero eyebrow legibility over photography, trust strip fit, stat row alignment */
+.hero-scrim{
+  background:
+    linear-gradient(90deg, rgba(13,12,11,0.62) 0%, rgba(13,12,11,0.34) 52%, rgba(13,12,11,0) 78%),
+    linear-gradient(180deg, rgba(13,12,11,0.55) 0%, rgba(13,12,11,0.35) 40%, rgba(13,12,11,0.96) 100%);
+}
+.hero .eyebrow{text-shadow:0 1px 8px rgba(13,12,11,0.85);}
+.trust-row{gap:14px 28px;}
+@media (min-width:901px){
+  .stat-row{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px 28px;}
 }
