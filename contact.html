@@ -7,6 +7,11 @@
 <title>Contact | Book a Consultation — PM Contracting</title>
 <meta name="description" content="Contact PM Contracting for construction consulting, project management, or equipment and materials procurement.">
 <link rel="canonical" href="https://pmcbuild.ca/contact.html">
+<meta property="og:site_name" content="PM Contracting">
+<meta property="og:title" content="Contact | Book a Consultation — PM Contracting">
+<meta property="og:description" content="Contact PM Contracting for construction consulting, project management, or equipment and materials procurement.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pmcbuild.ca/contact.html">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +20,7 @@
 <style>
   .contact-grid{display:grid; grid-template-columns:1.3fr 1fr; gap:64px; align-items:start;}
   .contact-card{border:1px solid var(--line-strong); padding:40px;}
-  .contact-card h3{font-size:1.1rem; margin-bottom:8px;}
+  .contact-card h3, .contact-card h2{font-size:1.1rem; margin-bottom:8px;}
   .contact-card p{margin-bottom:22px; font-size:0.95rem;}
   .contact-card a.btn{width:100%; text-align:center;}
   .contact-list{margin-top:28px;}
@@ -67,6 +72,7 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header>
   <div class="nav">
@@ -84,6 +90,7 @@
     <a href="contact.html" class="nav-cta">Book a Consultation</a>
   </div>
 </header>
+<main id="main">
 
 <section class="page-hero">
   <div class="wrap">
@@ -98,7 +105,7 @@
   <div class="wrap contact-grid">
     <div>
       <form id="inquiry-form" class="inquiry-form" action="https://formspree.io/f/mrenbzbe" method="POST">
-        <h3 style="font-family:var(--serif); font-size:1.4rem; margin-bottom:24px;">Send an Inquiry</h3>
+        <h2 style="font-family:var(--serif); font-size:1.4rem; margin-bottom:24px;">Send an Inquiry</h2>
         <div class="form-row">
           <div class="form-field">
             <label for="name">Full Name</label>
@@ -120,6 +127,15 @@
           </div>
         </div>
         <div class="form-field">
+          <label for="inquiry_type">Inquiry Type</label>
+          <select id="inquiry_type" name="inquiry_type">
+            <option value="Construction &amp; Contracting">Construction &amp; Contracting</option>
+            <option value="Project Management">Project Management</option>
+            <option value="Procurement &amp; Supply">Procurement &amp; Supply</option>
+            <option value="General inquiry">General inquiry</option>
+          </select>
+        </div>
+        <div class="form-field">
           <label for="timeline">Timeline</label>
           <select id="timeline" name="timeline">
             <option value="Just exploring">Just exploring</option>
@@ -132,7 +148,7 @@
           <label for="message">Project or procurement requirements</label>
           <textarea id="message" name="message" required></textarea>
         </div>
-        <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off">
+        <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="_subject" value="New PM Contracting Inquiry">
         <button type="submit" class="form-submit">Send Inquiry</button>
         <p class="form-note">We use your details to respond to your inquiry. See our <a href="privacy.html" style="color:var(--bronze-bright); text-decoration:underline;">Privacy Policy</a>. Please do not include sensitive personal information.</p>
@@ -140,7 +156,7 @@
       </form>
     </div>
     <div class="contact-card">
-      <h3>Request a Project Review</h3>
+      <h2>Request a Project Review</h2>
       <p>Already have quotes, plans, or a contractor's proposal? Email it over and we'll give you a straight assessment before you commit.</p>
       <a href="mailto:pmcontracting2020@gmail.com?subject=Project%20Review%20Request" class="btn btn-ghost">Request a Review</a>
       <div class="contact-list">
@@ -153,39 +169,41 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="brandmark" aria-label="PM Contracting, home">PM <span>CONTRACTING</span></a>
         <span class="brand-descriptor">Construction &middot; Project Management &middot; Procurement</span>
-        <p>Construction, project management, and procurement &amp; supply. Based in the South Okanagan, BC.</p>
+        <p>Based in the South Okanagan, British Columbia.</p>
       </div>
       <div class="footer-col">
-        <h4>Company</h4>
+        <p class="footer-heading">Company</p>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
-      <a href="procurement.html">Procurement</a>
+        <a href="procurement.html">Procurement</a>
         <a href="process.html">Process</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
       <div class="footer-col">
-        <h4>Explore</h4>
+        <p class="footer-heading">Explore</p>
         <a href="projects.html">Projects</a>
         <a href="service-area.html">Service Area</a>
         <a href="resources.html">Resources</a>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
+        <p class="footer-heading">Contact</p>
         <a href="mailto:pmcontracting2020@gmail.com">pmcontracting2020@gmail.com</a>
         <p>South Okanagan, BC</p>
         <a href="contact.html">Book a Consultation</a>
       </div>
     </div>
     <div class="footer-row">
-      <span>&copy; 2026 Pat Miazga Contracting Ltd. (BC1528503), operating as PM Contracting</span>
+      <span>&copy; 2026 PM Contracting. All rights reserved.</span>
       <span>Licensed &amp; Insured, British Columbia</span>
     </div>
+    <p class="footer-legal">PM Contracting is operated by Pat Miazga Contracting Ltd., British Columbia.</p>
   </div>
 </footer>
 
@@ -194,8 +212,14 @@
   const inquiryForm = document.getElementById('inquiry-form');
   if (inquiryForm) {
     const statusBox = document.getElementById('form-status');
+    const typeSelect = document.getElementById('inquiry_type');
+    if (typeSelect && new URLSearchParams(location.search).get('inquiry') === 'procurement') {
+      typeSelect.value = 'Procurement & Supply';
+    }
     inquiryForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const subject = inquiryForm.querySelector('[name="_subject"]');
+      if (subject && typeSelect) subject.value = 'New PM Contracting Inquiry - ' + typeSelect.value;
       const submitBtn = inquiryForm.querySelector('.form-submit');
       submitBtn.disabled = true;
       submitBtn.textContent = 'Sending…';
