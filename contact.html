@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
 <title>Contact | Book a Consultation — PM Contracting</title>
-<meta name="description" content="Book a consultation with PM Contracting for construction consulting, project management, or owner representation in the South Okanagan, BC.">
+<meta name="description" content="Contact PM Contracting for construction consulting, project management, or equipment and materials procurement.">
 <link rel="canonical" href="https://pmcbuild.ca/contact.html">
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +56,14 @@
   }
   .form-status.success{display:block; border:1px solid var(--bronze); color:var(--bronze-bright);}
   .form-status.error{display:block; border:1px solid #8a4a3a; color:#d99a86;}
-  @media (max-width:560px){.form-row{grid-template-columns:1fr;}}
+  .contact-grid > *, .form-row > *, .form-field{min-width:0;}
+  .contact-list .row{gap:12px; flex-wrap:wrap;}
+  .contact-list .row span:last-child{overflow-wrap:anywhere;}
+  @media (max-width:560px){
+    .form-row{grid-template-columns:minmax(0,1fr);}
+    .inquiry-form,.contact-card{padding:20px;}
+    .contact-list .row{flex-direction:column; gap:4px;}
+  }
 </style>
 </head>
 <body>
@@ -67,6 +74,7 @@
     <nav class="links">
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
+      <a href="procurement.html">Procurement</a>
       <a href="projects.html">Projects</a>
       <a href="process.html">Process</a>
       <a href="service-area.html">Service Area</a>
@@ -81,7 +89,7 @@
   <div class="wrap">
     <span class="breadcrumb"><a href="index.html">Home</a> / Contact</span>
     <span class="eyebrow" style="display:block; margin-top:22px;">Let's Talk</span>
-    <h1>Tell Us About Your Property.</h1>
+    <h1>Tell Us About Your Project or Supply Needs.</h1>
     <p>Every engagement starts with a conversation — no obligation, and no pressure. We'll tell you honestly whether PM Contracting is the right fit for what you're trying to do.</p>
   </div>
 </section>
@@ -107,7 +115,7 @@
             <input type="tel" id="phone" name="phone">
           </div>
           <div class="form-field">
-            <label for="location">Property Location</label>
+            <label for="location">Project or Delivery Location</label>
             <input type="text" id="location" name="location" placeholder="City or area">
           </div>
         </div>
@@ -121,14 +129,14 @@
           </select>
         </div>
         <div class="form-field">
-          <label for="message">What are you trying to accomplish?</label>
+          <label for="message">Project or procurement requirements</label>
           <textarea id="message" name="message" required></textarea>
         </div>
         <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off">
         <input type="hidden" name="_subject" value="New PM Contracting Inquiry">
         <button type="submit" class="form-submit">Send Inquiry</button>
-        <p class="form-note">We typically reply within one business day.</p>
-        <div class="form-status" id="form-status"></div>
+        <p class="form-note">We use your details to respond to your inquiry. See our <a href="privacy.html" style="color:var(--bronze-bright); text-decoration:underline;">Privacy Policy</a>. Please do not include sensitive personal information.</p>
+        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
       </form>
     </div>
     <div class="contact-card">
@@ -151,12 +159,13 @@
       <div class="footer-brand">
         <a href="index.html" class="brandmark" aria-label="PM Contracting, home">PM <span>CONTRACTING</span></a>
         <span class="brand-descriptor">Construction &middot; Project Management &middot; Procurement</span>
-        <p>Construction consulting, project management, and owner representation for the South Okanagan.</p>
+        <p>Construction, project management, and procurement &amp; supply. Based in the South Okanagan, BC.</p>
       </div>
       <div class="footer-col">
         <h4>Company</h4>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
+      <a href="procurement.html">Procurement</a>
         <a href="process.html">Process</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>

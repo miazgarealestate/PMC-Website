@@ -1,6 +1,6 @@
 # PM Contracting Website
 
-Construction consulting, project management, and owner representation — South Okanagan, BC.
+Construction consulting, project management, owner representation, and procurement & supply — South Okanagan, BC.
 
 Static site: no build step, no framework. Just HTML, CSS, and vanilla JS.
 
@@ -9,7 +9,9 @@ Static site: no build step, no framework. Just HTML, CSS, and vanilla JS.
 ```
 index.html          Home
 about.html           About Pat / PM Contracting
-services.html        8 service categories
+services.html        Construction and project management services
+procurement.html     Equipment and materials sourcing
+privacy.html         Website privacy policy (owner review required)
 projects.html         Case studies + completed work reference
 process.html          7-step process
 service-area.html     South Okanagan communities served
