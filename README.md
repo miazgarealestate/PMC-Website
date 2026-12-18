@@ -1,4 +1,4 @@
-# PMC Build Website
+# PM Contracting Website
 
 Construction consulting, project management, and owner representation — South Okanagan, BC.
 
@@ -8,7 +8,7 @@ Static site: no build step, no framework. Just HTML, CSS, and vanilla JS.
 
 ```
 index.html          Home
-about.html           About Pat / PMC Build
+about.html           About Pat / PM Contracting
 services.html        8 service categories
 projects.html         Case studies + completed work reference
 process.html          7-step process

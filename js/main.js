@@ -1,4 +1,4 @@
-// PMC Build — shared site behavior (mobile nav)
+// PM Contracting — shared site behavior (mobile nav)
 document.addEventListener('DOMContentLoaded', () => {
   const nav = document.querySelector('.nav');
   const links = document.querySelector('.nav .links');
@@ -15,6 +15,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const panel = document.createElement('div');
   panel.className = 'mobile-panel';
   panel.innerHTML = links.innerHTML;
+  if (cta) {
+    // header CTA is hidden on small screens, so keep it reachable inside the menu
+    const panelCta = document.createElement('a');
+    panelCta.href = cta.getAttribute('href');
+    panelCta.textContent = cta.textContent;
+    panelCta.className = 'panel-cta';
+    panel.appendChild(panelCta);
+  }
   document.body.appendChild(panel);
 
   const style = document.createElement('style');
@@ -28,6 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
       padding:10px 32px 24px;
     }
     .mobile-panel.open{display:flex;}
+    .mobile-panel a.panel-cta{color:var(--bronze-bright, #c99a68); border-bottom:none;}
     .mobile-panel a{
       font-family:var(--mono, monospace);
       font-size:0.85rem;

@@ -1,5 +1,5 @@
 /* ============================================================
-   PMC BUILD — Design System
+   PM CONTRACTING — Design System
    Construction Consulting · Project Management · South Okanagan
    ============================================================ */
 
@@ -71,12 +71,32 @@ header{
   max-width:1180px; margin:0 auto;
 }
 .brandmark{
+  display:inline-flex;
+  align-items:center;
+  gap:11px;
   font-family:var(--serif);
-  font-size:1.15rem;
-  letter-spacing:0.02em;
+  font-size:1.1rem;
+  font-weight:500;
+  letter-spacing:0.06em;
   color:var(--stone);
+  white-space:nowrap;
 }
-.brandmark span{color:var(--bronze-bright);}
+.brandmark::before{
+  content:"";
+  flex:none;
+  width:30px; height:30px;
+  background:url("../images/pm-mark.svg") center/contain no-repeat;
+}
+.brandmark span{color:var(--bronze-bright); letter-spacing:0.14em; font-size:0.86em;}
+.brand-descriptor{
+  display:block;
+  margin-bottom:12px;
+  font-family:var(--mono);
+  font-size:0.66rem;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  color:var(--bronze-bright);
+}
 nav.links{display:flex; gap:34px;}
 nav.links a{
   font-family:var(--mono);
@@ -412,7 +432,7 @@ footer{
   padding-bottom:44px;
   border-bottom:1px solid var(--line);
 }
-.footer-brand .brandmark{display:block; margin-bottom:14px;}
+.footer-brand .brandmark{display:inline-flex; margin-bottom:14px;}
 .footer-brand p{font-size:0.9rem; max-width:32ch;}
 .footer-col h4{
   font-family:var(--mono);
@@ -467,6 +487,10 @@ footer{
   .process-step::before{display:none;}
   .case-grid{grid-template-columns:1fr;}
   .footer-grid{grid-template-columns:1fr 1fr; gap:32px;}
+}
+@media (max-width:640px){
+  .nav{padding:16px 20px;}
+  .nav-cta{display:none;}
 }
 @media (max-width:560px){
   .footer-grid{grid-template-columns:1fr;}
@@ -628,3 +652,9 @@ footer{
 @media (max-width:560px){
   .project-grid{grid-template-columns:1fr;}
 }
+
+/* ===== LEGAL / PRIVACY PAGE ===== */
+.legal{max-width:760px;}
+.legal h3{font-size:1.25rem; margin-top:34px;}
+.legal h3:first-child{margin-top:0;}
+.legal p{margin-top:10px; max-width:68ch;}

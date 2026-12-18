@@ -1,4 +1,4 @@
-// PMC Build — service area map (Leaflet + CARTO dark basemap)
+// PM Contracting — service area map (Leaflet + CARTO dark basemap)
 document.addEventListener('DOMContentLoaded', function () {
   var el = document.getElementById('service-map');
   if (!el || typeof L === 'undefined') return;
